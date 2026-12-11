@@ -8,10 +8,10 @@ export const resume = {
   locationLink: "https://www.google.com/maps/place/Casablanca",
 
   about:
-    "I’m a <strong>Computer Science student</strong> and daily <a href='https://archlinux.org/' target='_blank' class='underline break-all' style='color: #a2c9eb'>Arch</a> user, interested in <strong>software</strong>, <strong>systems</strong>, and understanding how things work under the hood.",
+    "I’m a <strong>Computer Science student</strong> , interested in <strong>software</strong>, <strong>systems</strong>, and understanding how things work under the hood.",
 
   languagesSummary:
-  "Currently learning <strong>TypeScript</strong> and <strong>JavaScript</strong>, with a focus on building solid programming fundamentals.",
+  "Currently learning <strong>TypeScript</strong> and <strong>Pyhton</strong>, with a focus on building solid programming fundamentals.",
  
   runtimesSummary:
   "Messing around with <strong>Node.js</strong> and <strong>Deno</strong> when I feel like building something.",
@@ -19,12 +19,12 @@ export const resume = {
 skills: [
   "JavaScript",
   "TypeScript",
-  "Node.js",
-  "Deno",
+  "Python",
   "Git",
   "Linux",
-  "Arch Linux",
-  "Hyprland"
+  "Networking",
+  "Computer Architecture",
+  "Algorithms & Data Structures"
   ],
 
   contact: {
@@ -34,9 +34,9 @@ skills: [
       name: "GitHub",
       url: "https://github.com/nv8v",
     },
-    Telegram: {
-      name: "Telegram",
-      url: "https://t.me/SetByte",
+    Linkedin: {
+      name: "Linkedin",
+      url: "www.linkedin.com/in/saadelmanyani",
       },
     },
   },
@@ -44,14 +44,24 @@ skills: [
   resumeLink: "./documents/resume.pdf",
 
   futurePlans:
-  "Exploring <strong>Linux</strong>, operating systems, and systems programming while slowly going deeper down the rabbit hole and improving my programming knowledge.",
+  "Exploring <strong>Networks</strong>,<strong>Artificial Intelligence</strong>, <strong>Computer Systems</strong> , while slowly going deeper down the rabbit hole and improving my programming skills.",
 
   projects: [
   {
-    title: "Projects",
-    active: false,
-    description: "Nothing worth showing here yet. I’m still building.",
-    links: [],
+    title: "Balagh",
+    active: true,
+    description:
+      "A civic reporting platform for Casablanca. Helping residents report urban issues such as damaged roads, broken streetlights, and waste through photo-based reports, location tracking, and a public map.",
+    links: [
+      {
+        name: "GitHub",
+        url: "https://github.com/nv8v/Balagh",
+      },
+      {
+        name: "Live Demo",
+        url: "https://nv8v.github.io/Balagh/",
+      },
+    ],
   },
 ],
 } as const;
