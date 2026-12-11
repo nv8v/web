@@ -34,12 +34,13 @@ skills: [
       name: "GitHub",
       url: "https://github.com/nv8v",
     },
-    Linkedin: {
-      name: "Linkedin",
-      url: "www.linkedin.com/in/saadelmanyani",
-      },
+    LinkedIn: {
+      name: "LinkedIn",
+      url: "https://www.linkedin.com/in/saadelmanyani/",
     },
   },
+},
+
 
   resumeLink: "./documents/resume.pdf",
 
