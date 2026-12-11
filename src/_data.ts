@@ -48,21 +48,20 @@ skills: [
 
   projects: [
   {
-    title: "Balagh",
-    active: true,
-    description:
-      "A civic reporting platform for Casablanca. Helping residents report urban issues such as damaged roads, broken streetlights, and waste through photo-based reports, location tracking, and a public map.",
-    links: [
-      {
-        name: "GitHub",
-        url: "https://github.com/nv8v/Balagh",
-      },
-      {
-        name: "Live Demo",
-        url: "https://nv8v.github.io/Balagh/",
-      },
-    ],
-  },
+  title: "Balagh",
+  active: true,
+  description: "Making urban issues easier to report, track, and resolve.",
+  links: [
+    {
+      type: "GitHub",
+      href: "https://github.com/nv8v/Balagh",
+    },
+    {
+      type: "Live Demo",
+      href: "https://nv8v.github.io/Balagh/",
+    },
+  ],
+},
 ],
 } as const;
 
