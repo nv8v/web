@@ -44,7 +44,7 @@ skills: [
   resumeLink: "./documents/resume.pdf",
 
   futurePlans:
-  "Exploring <strong>Networks</strong>,<strong>Artificial Intelligence</strong>, <strong>Computer Systems</strong> , while slowly going deeper down the rabbit hole and improving my programming skills.",
+  "Exploring <strong>Networks</strong>, <strong>Artificial Intelligence</strong>, <strong>Computer Systems</strong>, while slowly going deeper down the rabbit hole and improving my programming skills.",
 
   projects: [
   {
