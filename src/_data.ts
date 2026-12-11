@@ -24,7 +24,7 @@ skills: [
   "Linux",
   "Networking",
   "Computer Architecture",
-  "Algorithms & Data Structures"
+  "Data Structures"
   ],
 
   contact: {
