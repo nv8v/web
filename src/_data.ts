@@ -32,7 +32,7 @@ skills: [
   social: {
     GitHub: {
       name: "GitHub",
-      url: "https://github.com/nv8v",
+      url: "https://github.com/0xVariant",
     },
     LinkedIn: {
       name: "LinkedIn",
@@ -55,7 +55,7 @@ skills: [
   links: [
     {
       type: "GitHub",
-      href: "https://github.com/nv8v/Balagh",
+      href: "https://github.com/0xVariant/Balagh",
     },
     {
       type: "Live Demo",
