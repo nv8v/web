@@ -3,7 +3,7 @@
 Built with Deno, Lume, JSX and Tailwind CSS.
 --------
 ```Bash
-git clone https://github.com/nv8v/web.git
+git clone https://github.com/0xVariant/web.git
 cd web
 deno task serve
 ```
